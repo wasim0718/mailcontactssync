@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MailContactsSync 隐私政策 / Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      line-height: 1.7;
+      color: #1d1d1f;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f5f5f7; background: #141416; }
+      .card { background: #1e1e22; border-color: #2f2f36; }
+      a { color: #4da3ff; }
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 19px; margin-top: 28px; }
+    .meta { color: #6e6e73; font-size: 14px; margin-bottom: 24px; }
+    .card {
+      background: #f5f7fa;
+      border: 1px solid #d9e2ec;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+    }
+    hr { border: 0; border-top: 1px solid #d2d2d7; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <h1>MailContactsSync 隐私政策</h1>
+  <div class="meta">生效日期：2026-12-02 · 适用应用：MailContactsSync for macOS（Bundle ID：<code>com.mailcontactssync.macos</code>）</div>
+
+  <div class="card">
+    <strong>核心承诺（零厂商云 · Data Not Collected）</strong><br />
+    MailContactsSync 是一款纯本地运行的 macOS 效率工具。开发者<strong>不收集、不存储、不出售、也不向任何第三方或开发者服务器上传</strong>您的邮箱账号密码、企业组织通讯录、个人联系人、设备标识或使用行为分析数据。
+  </div>
+
+  <h2>1. 应用如何处理您的数据</h2>
+  <ul>
+    <li><strong>网络通信范围</strong>：应用仅通过 HTTPS（TLS 1.2+）直接与您主动配置的企业 Coremail 邮件服务器通信；当您选择同步至 Outlook for Mac 时，应用通过系统原生 <code>ASWebAuthenticationSession</code> 经由 Microsoft 官方 OAuth 2.0 PKCE 端点与 Microsoft Graph API 直连您授权的 Microsoft 365 / Outlook.com 邮箱，绝不经过任何开发者中转服务器。</li>
+    <li><strong>系统通讯录（Contacts）与 Outlook 联系人访问</strong>：同步至 Apple Mail 时，应用仅在获得您明确授权且每次执行均经过 Dry-Run 变更预览确认后，将您勾选的企业字段同步至 macOS「通讯录」专用受管分组；同步至 Outlook 时无需申请 macOS 系统通讯录权限，仅写入带有「Coremail - 公司名」受管分类标记的 Outlook 联系人。应用<strong>绝不读取或修改联系人的“备注 / personalNotes”字段</strong>，亦不会修改或误删您的非受管个人联系人。</li>
+    <li><strong>凭据与本地映射库保护</strong>：邮箱密码、Microsoft OAuth 令牌与本地数据库主密钥仅加密存储于您的本机 macOS Data Protection Keychain（不同步至 iCloud）；本地映射库仅保存于您的 Mac 应用沙盒内并采用 AES-256-GCM 静态加密，排除在 Time Machine 备份之外。</li>
+  </ul>
+
+  <h2>2. 应用内反馈与 Bug 登记</h2>
+  <p>应用内置的「登记 Bug / 反馈」功能仅在您的 Mac 本地沙盒生成自动脱敏（移除密码、令牌、邮箱与手机号）的诊断文本文件，不会自动上传至任何服务器。仅当您主动复制文本或手动点击通过您的邮件客户端发送时，相关内容才会由您自行发出。</p>
+
+  <h2>3. 数据删除与完全控制权</h2>
+  <p>您随时可以使用应用内置的「一键安全清理受管数据」功能精准移除由本应用创建的受管联系人与受管分组（或 Outlook 受管分类联系人），或点击「断开登录」清除本地 OAuth 令牌；卸载应用并清理钥匙串条目即可彻底删除全部本地状态数据。</p>
+
+  <h2>4. 联系我们</h2>
+  <p>如对本隐私政策、技术支持或数据安全有任何疑问，请联系开发者支持邮箱：<a href="mailto:wayne_wee@outlook.com">wayne_wee@outlook.com</a>。</p>
+
+  <hr />
+
+  <h1>MailContactsSync Privacy Policy</h1>
+  <div class="meta">Effective Date: December 2, 2026 · App: MailContactsSync for macOS (<code>com.mailcontactssync.macos</code>)</div>
+
+  <div class="card">
+    <strong>Zero Vendor Cloud — Data Not Collected</strong><br />
+    MailContactsSync operates strictly on-device on your Mac. The developer does <strong>not collect, store, track, sell, or transmit</strong> your email credentials, corporate directory entries, personal contacts, diagnostics, or analytics to any developer-operated or third-party cloud server.
+  </div>
+
+  <h2>1. How Your Data Is Handled</h2>
+  <ul>
+    <li><strong>Direct Connections Only</strong>: Network requests occur exclusively over HTTPS (TLS 1.2+) directly between your Mac and the Coremail server URL you configure, and—when Outlook sync is enabled—directly to official Microsoft Identity Platform (OAuth 2.0 PKCE via <code>ASWebAuthenticationSession</code>) and Microsoft Graph API endpoints.</li>
+    <li><strong>macOS Contacts &amp; Outlook Contacts Access</strong>: For Apple Mail, with your explicit permission and mandatory Dry-Run preview confirmation, MailContactsSync writes only the corporate fields you choose into a dedicated managed group in macOS Contacts. For Outlook for Mac (Microsoft 365 / Outlook.com), macOS Contacts permission is not required; contacts are tagged with a dedicated <code>Coremail - [Company]</code> category. The app <strong>never reads or writes contact memos / personalNotes</strong> and never alters unmanaged personal contacts.</li>
+    <li><strong>Local Encryption &amp; Keychain</strong>: Passwords, Microsoft OAuth tokens, and the local database key are stored exclusively in macOS Data Protection Keychain (device-only, non-iCloud-syncing). Local sync mappings are encrypted at rest with AES-256-GCM inside the App Sandbox container and excluded from backups.</li>
+  </ul>
+
+  <h2>2. Local Bug Reporting</h2>
+  <p>The built-in Bug &amp; Feedback ledger saves automatically redacted Markdown summaries strictly locally on your Mac. Nothing is uploaded automatically; sharing a report only happens when you manually copy or send it via your own email client.</p>
+
+  <h2>3. Your Control &amp; Data Removal</h2>
+  <p>You can safely remove all app-created managed contacts and managed groups (or Outlook managed contacts) at any time using the built-in one-click Safe Cleanup Dry-Run tool, and disconnect Microsoft OAuth tokens with one click. Removing the app deletes its sandbox container.</p>
+
+  <h2>4. Contact &amp; Support</h2>
+  <p>If you have questions about this Privacy Policy or need technical support, please contact us at <a href="mailto:wayne_wee@outlook.com">wayne_wee@outlook.com</a>.</p>
+</body>
+</html>
